@@ -6,4 +6,4 @@ Handle missing configuration values
 
 ## Updated
 
-2026-11-30 09:10:35 UTC
+2026-12-01 16:46:47 UTC
